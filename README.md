@@ -4,7 +4,7 @@
 
 把ds装进一个独立窗口，把长对话结构化导出成 PDF 或 Markdown，还带字数统计。
 
-[下载](https://github.com/LynneScheutie/ScheutieOS_Download) · [源码](https://github.com/LynneScheutie/ScheutieOS)
+[下载与源码](https://github.com/LynneScheutie/ScheutieOS)
 
 ### Cadence
 

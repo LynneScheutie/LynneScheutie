@@ -1,25 +1,25 @@
-<h1 align="center">Lynne Scheutie</h1>
-
-<p align="center">法学を学びながら、条文を読み、出典を確かめ、目の前の作業に集中するための道具を作っています。</p>
-
 <p align="center">
-  <a href="https://github.com/LynneScheutie">GitHub</a> ·
-  <a href="https://github.com/QuotOS-Aurora-Lab">QuotOS Aurora Lab</a>
+  <img src="assets/profile-header.png" width="100%" alt="Lynne Scheutie — 法学とソフトウェア">
 </p>
+
+法学を学びながら、条文を読み、出典を確かめ、目の前の作業に集中するための道具を作っています。
 
 ## 最近の取り組み
 
-### Lawlearn（法法典）
-
-QuotOS Aurora Lab で開発している法律の読解ツールです。中国語の法令と司法解釈をオフラインで調べ、ブックマークやノートを整理できます。必要な条文をすぐ見つけて、そのまま読み進められることを大切にしています。
-
-[Lawlearn の配布と使い方](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download)
-
-### Eaue Lite
-
-簡体字中国語の短い大学レポート向けの Codex スキルです。テーマと目標字数から構成を組み、出典を確認し、脚注付きの Word 文書を出力します。
-
-[Eaue Lite のソースと使い方](https://github.com/LynneScheutie/Eaue-Lite)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Lawlearn（法法典）</h3>
+      <p>中国語の法令と司法解釈をオフラインで調べるツール。必要な条文を見つけ、ブックマークやノートを整理しながら読み進められます。</p>
+      <p><a href="https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download">配布と使い方 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Eaue Lite</h3>
+      <p>簡体字中国語の短い大学レポート向けの Codex スキル。構成と出典を整理し、脚注付きの Word 文書を出力します。</p>
+      <p><a href="https://github.com/LynneScheutie/Eaue-Lite">ソースと使い方 ↗</a></p>
+    </td>
+  </tr>
+</table>
 
 ## これまでの作品
 
@@ -31,4 +31,6 @@ QuotOS Aurora Lab で開発している法律の読解ツールです。中国�
 
 ## 開発で大切にしていること
 
-まず、いちばんよく使う機能を丁寧に仕上げます。検索やノートは、できるだけオフラインで使えるようにします。データも、端末に置けるものは手元に残します。
+> まず、いちばんよく使う機能を丁寧に仕上げます。検索やノートは、できるだけオフラインで使えるようにします。データも、端末に置けるものは手元に残します。
+
+[QuotOS Aurora Lab ↗](https://github.com/QuotOS-Aurora-Lab)

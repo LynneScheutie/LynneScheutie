@@ -1,38 +1,34 @@
-## 在做
+<h1 align="center">Lynne Scheutie</h1>
 
-### ScheutieOS
+<p align="center">学法律，也做一些读法条、写文章和专注用的工具。</p>
 
-把ds装进一个独立窗口，把长对话结构化导出成 PDF 或 Markdown，还带字数统计。
+<p align="center">
+  <a href="https://github.com/LynneScheutie">GitHub</a> ·
+  <a href="https://github.com/QuotOS-Aurora-Lab">QuotOS Aurora Lab</a>
+</p>
 
-[下载与源码](https://github.com/LynneScheutie/ScheutieOS)
+## 最近在做
 
-### Cadence
+### 法法典 Lawlearn
 
-4K 目押音游的桌面版。人工智能导论的平时作业之一。
+在 QuotOS Aurora Lab 做的法律阅读工具。可以离线查阅中文法条和司法解释、整理收藏和笔记。我希望打开它以后，很快就能找到原文，安静地往下读。
 
-[下载](https://github.com/LynneScheutie/Cadence_Download)
+[Lawlearn 下载与使用指南](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Download)
 
-### Zen Deck
+### Eaue Lite
 
-优绩主义防内耗机器。把日常该做的事做成卡池，抽一张就去做一张。
+一个面向短篇中文大学报告的 Codex 技能。它按题目和目标字数组织提纲、核对出处，并输出带脚注的 Word 文档。
 
-[下载](https://github.com/LynneScheutie/Zen_Deck_Download)
+[Eaue Lite 源码与用法](https://github.com/LynneScheutie/Eaue-Lite)
 
----
+## 其他作品
 
-## QuotOS Aurora Lab
+- [Zen Deck](https://github.com/LynneScheutie/Zen_Deck_Download) · 把待办做成任务卡，抽一张就开始做。带专注计时，可离线使用。
+- [Cadence](https://github.com/LynneScheutie/Cadence_Download) · 人工智能导论的课程作品，一款用四个按键玩的桌面音游。
+- [Sermo](https://github.com/QuotOS-Aurora-Lab/Sermo) · 从 Lawlearn 拆出来的 QuotOS Aether 独立 macOS 客户端，对话记录保存在本机。
+- [Speculum](https://github.com/QuotOS-Aurora-Lab/QuotOS_Speculum_Download) · 用链接下载视频的 macOS 小工具。
+- [ScheutieOS](https://github.com/LynneScheutie/ScheutieOS) · 在独立窗口使用 DeepSeek，把长对话导出为 PDF 或 Markdown。已停止维护，源码和既有安装包仍可获取。
 
-另外在做一个独立软件小组，做法律工具与桌面端小应用。
+## 做工具时看重的事
 
-**法法典 Lawlearn** — 离线法条库配 AI 解释  
-**Sermo** — QuotOS Aether 的独立应用版  
-**Speculum** — 视频下载小工具
-
-[去看看](https://github.com/QuotOS-Aurora-Lab)
-
----
-
-## 一点偏好
-
-断网专注是对的  
-数据能留在这台机器上，就不往上送。
+先把最常用的那件事做好。查阅、笔记这类日常操作尽量能离线完成，数据能放在自己的设备上，就留在那里。

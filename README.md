@@ -70,16 +70,6 @@ AI を活用して思考の可能性を広げることを目指しています�
 - 🌐 人文社会科学に関する読書
 - ☕ 気ままな個人開発
 
-## ✦ GitHub Stats
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=LynneScheutie&show_icons=true&hide_border=true&theme=transparent&title_color=9184BD&icon_color=9184BD" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LynneScheutie&layout=compact&hide_border=true&theme=transparent&title_color=9184BD" />
-
-</div>
-
 ---
 
 <div align="center">
